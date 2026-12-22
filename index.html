@@ -4,14 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>病気の新しい知見ノート｜こころ編</title>
-<meta name="description" content="精神疾患・こころの病気について、学術論文で新たに分かったことを、出典付きで一般の人向けにやさしく解説する情報サイト。医療助言ではありません。">
+<meta name="description" content="精神疾患・こころの病気について、病名ごとに、学術論文で新たに分かったことを出典付きで一般の人向けにやさしく解説する情報サイト。医療助言ではありません。">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">本文へ移動</a>
-
 <!-- 最初に読んでほしい注意喚起 -->
-<section class="alert" aria-labelledby="alert-title">
+<section class="alert" id="full-warning" aria-labelledby="alert-title">
   <div class="wrap">
     <p class="alert-kicker">最初に、必ずお読みください</p>
     <h1 id="alert-title">このサイトは、診断や治療のためのものではありません</h1>
@@ -49,7 +48,6 @@
     <p class="agree">この前提を理解したうえで、下の記事をお読みください。</p>
   </div>
 </section>
-
 <header class="hero">
   <div class="wrap">
     <p class="eyebrow">出典付き・一般の人向け</p>
@@ -61,12 +59,11 @@
       <div><span>3</span><strong>まだ分からないこと</strong><p>期待しすぎないために</p></div>
       <div><span>4</span><strong>出典</strong><p>論文へ直接リンク</p></div>
     </div>
-    <p class="updated">最終確認日：2026年12月23日 ／ 掲載：13件</p>
+    <p class="updated">最終確認日：2026年12月23日 ／ 病名ごとに分けて掲載：全13件</p>
   </div>
 </header>
-
 <main id="main" class="wrap">
-  <section aria-labelledby="read-title" class="guide">
+<section aria-labelledby="read-title" class="guide">
     <h2 id="read-title">読み方の約束</h2>
     <div class="guide-grid">
       <p><b class="badge strong">かなり確か</b> 大規模な研究や承認など、土台が比較的しっかりしているもの。</p>
@@ -75,203 +72,72 @@
     </div>
     <p class="note">「新しい」＝「すぐ使える」ではありません。研究の段階を分けて読むことが、このサイトの一番大事な使い方です。</p>
   </section>
-
-  <nav class="filters" aria-label="病気・テーマで絞り込む">
-    <button class="filter active" data-filter="all">すべて</button>
-    <button class="filter" data-filter="depression">うつ病</button>
-    <button class="filter" data-filter="schizophrenia">統合失調症</button>
-    <button class="filter" data-filter="bipolar">双極症</button>
-    <button class="filter" data-filter="adhd">ADHD</button>
-    <button class="filter" data-filter="anxiety">不安</button>
-    <button class="filter" data-filter="life">生活・支援</button>
-  </nav>
-  <p id="count" class="count" aria-live="polite"></p>
-
-  <section class="cards" id="cards">
-
-    <article class="card" data-tags="schizophrenia">
-      <div class="meta"><span>統合失調症</span><span>2024年</span><b class="badge strong">かなり確か</b></div>
-      <h3>約30年ぶり、仕組みの違う新しい薬が米国で承認された</h3>
-      <p class="finding"><strong>分かったこと：</strong>これまでの薬の多くは脳の「ドーパミン」という伝令役を止める方法でした。新しい薬コベンフィは、別の伝令役「アセチルコリン」の受け取り口に働きかける、初めてのタイプとして米国で承認されました。</p>
-      <div class="diagram flow" aria-label="従来の薬と新しい薬の違い">
-        <div><small>従来の中心</small><strong>ドーパミンの受け取り口を止める</strong></div><i>→</i>
-        <div class="accent"><small>新しい薬</small><strong>アセチルコリンの受け取り口を調整する</strong></div>
-      </div>
-      <p>5週間の試験では、症状の点数の下がり方が、偽薬より約8〜10点大きくなりました。</p>
-      <p class="unknown"><strong>まだ分からないこと：</strong>長く使ったときの効果や副作用、日本での承認・使える条件、誰に合うかは別途確認が必要です。吐き気、便秘、血圧や脈への影響なども報告されています。</p>
-      <p class="source">出典：<a href="https://www.fda.gov/news-events/press-announcements/fda-approves-drug-new-mechanism-action-treatment-schizophrenia" target="_blank" rel="noopener noreferrer">米国FDA発表（2024年9月26日）</a>／Kaulら、<i>Lancet</i> 2024（EMERGENT-2）</p>
-    </article>
-
-    <article class="card" data-tags="depression">
-      <div class="meta"><span>うつ病</span><span>2025年</span><b class="badge strong">かなり確か</b></div>
-      <h3>うつ病は「一つの原因」ではなく、小さな遺伝の違いがたくさん集まる</h3>
-      <p class="finding"><strong>分かったこと：</strong>29か国、500万人を超える人の遺伝情報を調べた研究で、うつ病と関係する遺伝の違いが697件見つかり、関係する場所635か所のうち293か所は新しく見つかったものでした。</p>
-      <div class="diagram stats">
-        <div><strong>500万人+</strong><span>調べた人数</span></div>
-        <div><strong>697件</strong><span>関係する遺伝の違い</span></div>
-        <div><strong>293か所</strong><span>新しく見つかった</span></div>
-        <div><strong>308個</strong><span>関係が強いとみられる遺伝子</span></div>
-      </div>
-      <p>一つひとつの影響はとても小さいため、「この遺伝子があるから必ずうつ病になる」という話ではありません。感情に関わる脳の働きや、新しい薬の候補を探す手がかりになります。</p>
-      <p class="unknown"><strong>まだ分からないこと：</strong>遺伝情報だけで個人の発症や治療の合う・合わないを正確に当てる段階ではありません。</p>
-      <p class="source">出典：Major Depressive Disorder Working Group of the Psychiatric Genomics Consortium, <i>Cell</i> 2025. <a href="https://doi.org/10.1016/j.cell.2024.12.002" target="_blank" rel="noopener noreferrer">DOI: 10.1016/j.cell.2024.12.002</a></p>
-    </article>
-
-    <article class="card" data-tags="bipolar">
-      <div class="meta"><span>双極症</span><span>2025年</span><b class="badge strong">かなり確か</b></div>
-      <h3>双極症に関係する遺伝の場所が、一気に約4倍見つかった</h3>
-      <p class="finding"><strong>分かったこと：</strong>約290万人の遺伝情報を調べ、双極症のなりやすさと関係する場所を298か所見つけました。特に大事そうな遺伝子は36個に絞られました。</p>
-      <div class="diagram bars" aria-label="双極症の遺伝研究の規模">
-        <div><span>双極症の人</span><i style="--w:18%"></i><b>約15.8万人</b></div>
-        <div><span>比較した人</span><i style="--w:100%"></i><b>約280万人</b></div>
-        <div><span>見つかった場所</span><i style="--w:62%"></i><b>298か所</b></div>
-      </div>
-      <p>東アジアの人を含む研究だったため、これまで欧米中心だった研究より、幅広い人に当てはまる手がかりが増えました。</p>
-      <p class="unknown"><strong>まだ分からないこと：</strong>見つかった遺伝子が、体の中でどう働いて気分の波につながるのか、薬にできるかはこれからです。</p>
-      <p class="source">出典：O’Connellら, <i>Nature</i> 2025. <a href="https://doi.org/10.1038/s41586-024-08468-9" target="_blank" rel="noopener noreferrer">DOI: 10.1038/s41586-024-08468-9</a>／<a href="https://www.nimh.nih.gov/news/science-updates/2025/study-illuminates-the-genetic-architecture-of-bipolar-disorder" target="_blank" rel="noopener noreferrer">米国国立精神衛生研究所の解説</a></p>
-    </article>
-
-    <article class="card" data-tags="adhd">
-      <div class="meta"><span>ADHD</span><span>2025年</span><b class="badge promising">有望だが途中</b></div>
-      <h3>まれだけれど影響の大きい遺伝の違いが、ADHDでも見つかった</h3>
-      <p class="finding"><strong>分かったこと：</strong>ADHDの人約8,900人と比較する人約5万4,000人を調べ、3つの遺伝子にある、まれで影響の大きい違いが見つかりました。持っている人では、ADHDのなりやすさが約6〜15倍と見積もられました。</p>
-      <div class="diagram flow">
-        <div><small>まれな遺伝の違い</small><strong>MAP1A・ANO8・ANK2</strong></div><i>→</i>
-        <div><small>脳の発達</small><strong>神経細胞のつながりや働きに影響</strong></div><i>→</i>
-        <div class="accent"><small>結果</small><strong>注意・衝動の調整が難しくなりやすい</strong></div>
-      </div>
-      <p>ただし「まれ」であることが大切です。ADHDの人の大半は、この3つだけでは説明できません。</p>
-      <p class="unknown"><strong>まだ分からないこと：</strong>遺伝子検査で診断したり、治療を選んだりできる段階ではありません。</p>
-      <p class="source">出典：Demontisら, <i>Nature</i> 2026年号（2025年11月オンライン公開）. <a href="https://pubmed.ncbi.nlm.nih.gov/41224997/" target="_blank" rel="noopener noreferrer">PubMed</a></p>
-    </article>
-
-    <article class="card" data-tags="depression life">
-      <div class="meta"><span>うつ病・運動</span><span>2024年</span><b class="badge promising">有望だが途中</b></div>
-      <h3>歩く・走る、ヨガ、筋トレは、うつ症状を軽くする助けになりうる</h3>
-      <p class="finding"><strong>分かったこと：</strong>218件の試験、約1万4,000人をまとめた研究では、歩行・ジョギング、ヨガ、筋力トレーニングなどで、うつ症状が中くらい下がりました。</p>
-      <div class="diagram bars" aria-label="運動の種類と症状の改善の大きさ">
-        <div><span>歩行・ジョギング</span><i style="--w:100%"></i><b>大きめ</b></div>
-        <div><span>ヨガ</span><i style="--w:89%"></i><b>中くらい</b></div>
-        <div><span>筋トレ</span><i style="--w:79%"></i><b>中くらい</b></div>
-        <div><span>太極拳・気功</span><i style="--w:68%"></i><b>中くらい</b></div>
-      </div>
-      <p class="caption">棒は研究で報告された改善の大きさ（効果量）の相対比較です。個人の改善率ではありません。</p>
-      <p class="unknown"><strong>注意：</strong>元の試験の質にはばらつきがあり、研究者自身も確かさは「低い〜とても低い」と評価しています。運動できないほどつらい時期に無理を勧めるものではありません。</p>
-      <p class="source">出典：Noetelら, <i>BMJ</i> 2024. <a href="https://doi.org/10.1136/bmj-2023-075847" target="_blank" rel="noopener noreferrer">DOI: 10.1136/bmj-2023-075847</a></p>
-    </article>
-
-    <article class="card" data-tags="depression anxiety life">
-      <div class="meta"><span>睡眠・こころ</span><span>2020年〜</span><b class="badge promising">有望だが途中</b></div>
-      <h3>眠れないことは、症状の一つであると同時に、悪化の入口にもなる</h3>
-      <p class="finding"><strong>分かったこと：</strong>不眠とうつ・不安は、どちらか一方だけが原因なのではなく、互いに強め合う関係が示されています。不眠への認知行動療法で眠りが良くなると、うつや不安、被害的に感じやすい気持ちも少し軽くなることが試験で示されました。</p>
-      <div class="diagram loop" aria-label="不眠とこころの不調が互いに強め合う図">
-        <div><strong>眠れない</strong><span>疲れ・集中の低下</span></div><i>⇄</i>
-        <div><strong>うつ・不安</strong><span>心配でさらに眠れない</span></div>
-      </div>
-      <p>だから、こころの治療では「眠りを別問題として後回しにしない」ことが大切だと考えられるようになっています。</p>
-      <p class="unknown"><strong>まだ分からないこと：</strong>睡眠薬や市販の睡眠サポート商品が同じ効果を持つとは限りません。眠気や依存などの危険もあります。</p>
-      <p class="source">出典：Freemanら, <i>Lancet Psychiatry</i> 2017（大学生3,755人の試験）／Freemanら, <i>Lancet Psychiatry</i> 2020（総説）</p>
-    </article>
-
-    <article class="card" data-tags="depression anxiety life">
-      <div class="meta"><span>AI・支援</span><span>2025年</span><b class="badge promising">有望だが途中</b></div>
-      <h3>専門家が作ったAIチャットで、うつ・不安が軽くなった試験</h3>
-      <p class="finding"><strong>分かったこと：</strong>うつ、不安、摂食の問題の危険が高い成人210人を、AIチャットを使う群と待つ群に分けました。8週間後、AI群では症状が平均で次のように下がりました。</p>
-      <div class="diagram bars" aria-label="AIチャット試験での症状低下率">
-        <div><span>うつ</span><i style="--w:100%"></i><b>平均51%低下</b></div>
-        <div><span>不安</span><i style="--w:61%"></i><b>平均31%低下</b></div>
-        <div><span>摂食の心配</span><i style="--w:37%"></i><b>平均19%低下</b></div>
-      </div>
-      <p class="unknown"><strong>大事な限界：</strong>比べた相手は「待っているだけの群」で、人間の専門家ではありません。自殺の危険が高い人、躁状態、精神病症状のある人は含まれていません。一般の生成AIに相談すれば同じ結果になる、という意味でもありません。</p>
-      <p class="source">出典：Heinzら, <i>NEJM AI</i> 2025. <a href="https://doi.org/10.1056/AIoa2400802" target="_blank" rel="noopener noreferrer">DOI: 10.1056/AIoa2400802</a></p>
-    </article>
-
-    <article class="card" data-tags="depression">
-      <div class="meta"><span>うつ病・炎症</span><span>2026年</span><b class="badge early">まだ初期</b></div>
-      <h3>体の炎症が強い一部のうつ病では、炎症を抑える治療が助けになるかもしれない</h3>
-      <p class="finding"><strong>分かったこと：</strong>血液検査の炎症の目安（CRP）が高めの人を対象にした11件の試験をまとめると、炎症を抑える薬で、楽しさを感じにくい症状とうつ症状が少し軽くなりました。</p>
-      <div class="diagram flow">
-        <div><small>一部の人</small><strong>炎症の目安が高め</strong></div><i>→</i>
-        <div><small>研究中の治療</small><strong>炎症を抑える</strong></div><i>→</i>
-        <div class="accent"><small>見られた変化</small><strong>症状が少し軽く</strong></div>
-      </div>
-      <p class="unknown"><strong>まだ分からないこと：</strong>「治った」と言える割合は、偽薬と比べてはっきり増えませんでした。市販の痛み止めをうつ病のために飲むことを勧める結果ではありません。</p>
-      <p class="source">出典：Mac Giollabhuiら, <i>American Journal of Psychiatry</i> 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/41366844/" target="_blank" rel="noopener noreferrer">PubMed</a></p>
-    </article>
-
-    <article class="card" data-tags="depression anxiety life">
-      <div class="meta"><span>腸・こころ</span><span>2025年</span><b class="badge early">まだ初期</b></div>
-      <h3>腸内細菌への働きかけは有望。ただし「どの菌が、誰に」は未確定</h3>
-      <p class="finding"><strong>分かったこと：</strong>うつや不安と診断された人を対象にした23件の試験、約1,400人をまとめると、プロバイオティクス（生きた菌を含むもの）で症状が下がる傾向が見られました。</p>
-      <div class="diagram stats">
-        <div><strong>23件</strong><span>まとめた試験</span></div>
-        <div><strong>約1,400人</strong><span>参加者</span></div>
-        <div><strong>ばらばら</strong><span>菌の種類・量・期間</span></div>
-      </div>
-      <p class="unknown"><strong>まだ分からないこと：</strong>商品ごとに菌も量も違うため、「ヨーグルトやサプリを飲めば治る」とは言えません。免疫が弱い人などでは安全面の確認も必要です。</p>
-      <p class="source">出典：<i>Nutrition Reviews</i> 2025. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12166186/" target="_blank" rel="noopener noreferrer">論文全文（PMC）</a></p>
-    </article>
-
-    <article class="card" data-tags="depression">
-      <div class="meta"><span>うつ病・新薬候補</span><span>2026年</span><b class="badge early">まだ初期</b></div>
-      <h3>話題のサイロシビン、厳しい試験では「はっきり効いた」とは言えなかった</h3>
-      <p class="finding"><strong>分かったこと：</strong>治療が効きにくいうつ病の成人144人を調べた試験では、6週間後に大きく良くなった人の割合は、サイロシビン25mgで17.0%、比較した薬で10.6〜12.5%でした。差は、偶然ではないと言える水準に達しませんでした。</p>
-      <div class="diagram bars" aria-label="サイロシビン試験で大きく良くなった人の割合">
-        <div><span>サイロシビン25mg</span><i style="--w:100%"></i><b>17.0%</b></div>
-        <div><span>少量5mg</span><i style="--w:74%"></i><b>12.5%</b></div>
-        <div><span>比較薬</span><i style="--w:62%"></i><b>10.6%</b></div>
-      </div>
-      <p>一部の測り方では改善が見られたため、研究が終わったわけではありません。ただ、期待だけが先に大きくなるのは危険です。</p>
-      <p class="unknown"><strong>安全面：</strong>投与日に死にたい気持ちが強まった報告や、幻覚が長く残る例もありました。日本では違法な物質であり、自己使用を勧めるものではありません。</p>
-      <p class="source">出典：EPISODE試験, <i>JAMA Psychiatry</i> 2026. <a href="https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2846478" target="_blank" rel="noopener noreferrer">論文ページ</a></p>
-    </article>
-
-    <article class="card" data-tags="depression anxiety life">
-      <div class="meta"><span>糖尿病・肥満の薬とこころ</span><span>2025年</span><b class="badge promising">有望だが途中</b></div>
-      <h3>GLP-1の薬で、精神面の副作用が増える証拠は見つからなかった</h3>
-      <p class="finding"><strong>分かったこと：</strong>糖尿病や肥満の人を対象にした80件の試験、約10万8,000人をまとめると、GLP-1受容体作動薬を使った群で、重い精神面の副作用やうつ症状の悪化が増える結果は見られませんでした。生活の質は少し良くなっていました。</p>
-      <div class="diagram stats">
-        <div><strong>80件</strong><span>まとめた試験</span></div>
-        <div><strong>約10.8万人</strong><span>参加者</span></div>
-        <div><strong>増加なし</strong><span>重い精神面の副作用</span></div>
-      </div>
-      <p class="unknown"><strong>まだ分からないこと：</strong>もともと精神疾患のある人は試験から外れていることが多く、うつ病の治療薬として使えるという意味ではありません。</p>
-      <p class="source">出典：Pierretら, <i>JAMA Psychiatry</i> 2025. <a href="https://pubmed.ncbi.nlm.nih.gov/40366681/" target="_blank" rel="noopener noreferrer">PubMed</a></p>
-    </article>
-
-    <article class="card" data-tags="depression">
-      <div class="meta"><span>産後うつ</span><span>2023年</span><b class="badge strong">かなり確か</b></div>
-      <h3>産後うつ専用の、飲み薬が初めて米国で承認された</h3>
-      <p class="finding"><strong>分かったこと：</strong>ズラノロンは、14日間、夜に飲む形で、産後うつの治療薬として米国で初めて飲み薬の承認を受けました。試験では早い人で3日目から症状の改善が見られました。</p>
-      <div class="diagram flow">
-        <div><small>期間</small><strong>14日間</strong></div><i>→</i>
-        <div><small>飲み方</small><strong>夜に1日1回</strong></div><i>→</i>
-        <div class="accent"><small>試験で見られた変化</small><strong>早ければ3日目から改善</strong></div>
-      </div>
-      <p class="unknown"><strong>注意：</strong>眠気やめまいで運転などが危険になるため、強い警告が付けられています。一般のうつ病への承認は米国でも見送られました。日本での扱いは別途確認が必要です。</p>
-      <p class="source">出典：<a href="https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-treatment-postpartum-depression" target="_blank" rel="noopener noreferrer">米国FDA発表（2023年8月4日）</a></p>
-    </article>
-
-    <article class="card" data-tags="depression">
-      <div class="meta"><span>うつ病・脳刺激</span><span>2022年</span><b class="badge promising">有望だが途中</b></div>
-      <h3>脳の地図に合わせて5日間で集中して行う磁気刺激が注目されている</h3>
-      <p class="finding"><strong>分かったこと：</strong>薬が効きにくいうつ病の29人を対象にした試験では、個人の脳画像で狙う場所を決め、5日間に集中して磁気刺激を行う方法で、症状がほぼ消えた人の割合が本物の治療で78.6%、見せかけの治療で13.3%でした。</p>
-      <div class="diagram bars" aria-label="集中型磁気刺激試験で症状がほぼ消えた人の割合">
-        <div><span>本物の治療</span><i style="--w:100%"></i><b>78.6%</b></div>
-        <div><span>見せかけの治療</span><i style="--w:17%"></i><b>13.3%</b></div>
-      </div>
-      <p class="unknown"><strong>大事な限界：</strong>人数が29人と少なく、1つの施設の結果です。効果がどれくらい続くか、費用や受けられる場所も含め、より大きな確認が必要です。</p>
-      <p class="source">出典：Coleら, <i>American Journal of Psychiatry</i> 2022（Stanford Neuromodulation Therapy試験）</p>
-    </article>
-
-  </section>
-
-  <section class="next">
-    <h2>次に調べるテーマ候補</h2>
-    <p>不安症、PTSD、強迫症、摂食症、依存症、認知症とこころ、子どものこころ、働く人のメンタルヘルスなどへ広げていく予定です。どの病気を次に扱うかは、出典の確かさを優先して決めます。</p>
-  </section>
-
-  <section class="policy" id="policy">
+<section aria-labelledby="diseases-title" class="diseases">
+<h2 id="diseases-title">病名から選ぶ</h2>
+<p class="lead">知りたい病名のページを開いてください。記事は病名ごとに分かれています。</p>
+<div class="disease-grid">
+<article class="disease-card">
+<h3><a href="depression.html">うつ病</a></h3>
+<p>気分の落ち込みや楽しさの低下が続く病気。原因の研究、生活面の研究、新しい治療候補を分けて読みます。</p>
+<p class="disease-count">5件の知見</p>
+<ul><li><a href="depression.html#finding-2">うつ病は「一つの原因」ではなく、小さな遺伝の違いがたくさん集まる</a></li>
+<li><a href="depression.html#finding-5">歩く・走る、ヨガ、筋トレは、うつ症状を軽くする助けになりうる</a></li>
+<li><a href="depression.html#finding-8">体の炎症が強い一部のうつ病では、炎症を抑える治療が助けになるかもしれない</a></li>
+<li><a href="depression.html#finding-10">話題のサイロシビン、厳しい試験では「はっきり効いた」とは言えなかった</a></li>
+<li><a href="depression.html#finding-13">脳の地図に合わせて5日間で集中して行う磁気刺激が注目されている</a></li></ul>
+<p><a class="disease-link" href="depression.html">うつ病のページを開く →</a></p>
+</article>
+<article class="disease-card">
+<h3><a href="schizophrenia.html">統合失調症</a></h3>
+<p>幻覚や妄想、意欲の低下などに関わる病気。新しい仕組みの薬など、治療の選択肢の変化を中心にまとめます。</p>
+<p class="disease-count">1件の知見</p>
+<ul><li><a href="schizophrenia.html#finding-1">約30年ぶり、仕組みの違う新しい薬が米国で承認された</a></li></ul>
+<p><a class="disease-link" href="schizophrenia.html">統合失調症のページを開く →</a></p>
+</article>
+<article class="disease-card">
+<h3><a href="bipolar.html">双極症</a></h3>
+<p>気分が高まる時期と落ち込む時期を繰り返す病気。まずは遺伝研究の大きな進展からまとめます。</p>
+<p class="disease-count">1件の知見</p>
+<ul><li><a href="bipolar.html#finding-3">双極症に関係する遺伝の場所が、一気に約4倍見つかった</a></li></ul>
+<p><a class="disease-link" href="bipolar.html">双極症のページを開く →</a></p>
+</article>
+<article class="disease-card">
+<h3><a href="adhd.html">ADHD</a></h3>
+<p>注意の持続や衝動の調整が難しい特性・病気。脳の発達と遺伝の研究を中心にまとめます。</p>
+<p class="disease-count">1件の知見</p>
+<ul><li><a href="adhd.html#finding-4">まれだけれど影響の大きい遺伝の違いが、ADHDでも見つかった</a></li></ul>
+<p><a class="disease-link" href="adhd.html">ADHDのページを開く →</a></p>
+</article>
+<article class="disease-card">
+<h3><a href="anxiety.html">不安症・睡眠</a></h3>
+<p>強い不安や心配、眠れなさに関わるテーマ。不安とうつにまたがる研究もここに置きます。</p>
+<p class="disease-count">3件の知見</p>
+<ul><li><a href="anxiety.html#finding-6">眠れないことは、症状の一つであると同時に、悪化の入口にもなる</a></li>
+<li><a href="anxiety.html#finding-7">専門家が作ったAIチャットで、うつ・不安が軽くなった試験</a></li>
+<li><a href="anxiety.html#finding-9">腸内細菌への働きかけは有望。ただし「どの菌が、誰に」は未確定</a></li></ul>
+<p><a class="disease-link" href="anxiety.html">不安症・睡眠のページを開く →</a></p>
+</article>
+<article class="disease-card">
+<h3><a href="postpartum-depression.html">産後うつ</a></h3>
+<p>出産前後に起こるうつ状態。専用の治療薬など、時期に特有の知見をまとめます。</p>
+<p class="disease-count">1件の知見</p>
+<ul><li><a href="postpartum-depression.html#finding-12">産後うつ専用の、飲み薬が初めて米国で承認された</a></li></ul>
+<p><a class="disease-link" href="postpartum-depression.html">産後うつのページを開く →</a></p>
+</article>
+<article class="disease-card">
+<h3><a href="body-and-mind.html">身体の病気とこころ</a></h3>
+<p>糖尿病や肥満など、身体の病気の治療がこころにどう影響するかという、病名をまたぐテーマです。</p>
+<p class="disease-count">1件の知見</p>
+<ul><li><a href="body-and-mind.html#finding-11">GLP-1の薬で、精神面の副作用が増える証拠は見つからなかった</a></li></ul>
+<p><a class="disease-link" href="body-and-mind.html">身体の病気とこころのページを開く →</a></p>
+</article>
+</div>
+</section>
+<section class="next">
+<h2>次に調べるテーマ候補</h2>
+<p>PTSD、強迫症、摂食症、依存症、認知症とこころ、子どものこころ、働く人のメンタルヘルスなどへ広げていく予定です。新しい病名は、この一覧にページとして追加します。</p>
+</section>
+<section class="policy" id="policy">
     <h2>このサイトの作り方と責任について</h2>
     <ul>
       <li>原則として、査読のある学術論文、公的機関の発表を出典にします。SNSや動画の噂だけでは記事にしません。</li>
@@ -283,14 +149,10 @@
     </ul>
   </section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <p><strong>病気の新しい知見ノート｜こころ編</strong></p>
-    <p>このサイトは一般向けの情報提供を目的とし、医療助言ではありません。症状で困っているときは、医療機関や公的な相談窓口へご相談ください。</p>
-    <p><a href="#policy">作り方と責任について</a> ／ 最終確認日：2026年12月23日</p>
-  </div>
-</footer>
-<script src="app.js"></script>
+<footer><div class="wrap">
+<p><strong>病気の新しい知見ノート｜こころ編</strong></p>
+<p>このサイトは一般向けの情報提供を目的とし、医療助言ではありません。症状で困っているときは、医療機関や公的な相談窓口へご相談ください。</p>
+<p><a href="#policy">作り方と責任について</a> ／ 最終確認日：2026年12月23日</p>
+</div></footer>
 </body>
 </html>
